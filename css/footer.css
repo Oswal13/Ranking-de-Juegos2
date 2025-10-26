@@ -1,0 +1,37 @@
+footer {
+  background-color: #003366;
+  color: white;
+  text-align: center;
+  padding: 20px 10px;
+  margin-top: 40px;
+}
+
+.footer-enlaces {
+  margin-bottom: 10px;
+}
+
+.footer-enlaces h3 {
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
+
+.footer-enlaces ul {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.footer-enlaces a {
+  color: #00aaff;
+  transition: 0.3s;
+}
+
+.footer-enlaces a:hover {
+  color: #66c2ff;
+}
+
+footer p {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}

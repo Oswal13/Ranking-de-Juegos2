@@ -1,0 +1,63 @@
+header {
+  background-color: #003366;
+  color: white;
+  padding: 10px 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.header-contenedor {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  margin: auto;
+  flex-wrap: wrap;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 60px;
+  height: auto;
+}
+
+.logo h1 {
+  font-size: 1.5rem;
+}
+
+nav ul {
+  display: flex;
+  gap: 15px;
+}
+
+nav a {
+  color: white;
+  padding: 5px 10px;
+  transition: 0.3s;
+}
+
+nav a:hover,
+nav a.activo {
+  background-color: #0066ff;
+  border-radius: 5px;
+}
+
+.buscador {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.buscador input {
+  padding: 5px;
+  border-radius: 5px;
+  border: none;
+}
+
+.buscador button {
+  padding: 6px 10px;
+}

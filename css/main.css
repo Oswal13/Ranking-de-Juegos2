@@ -1,0 +1,83 @@
+main {
+  width: 90%;
+  margin: 20px auto;
+}
+
+.juego {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  margin-bottom: 25px;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.juego:hover {
+  transform: scale(1.02);
+}
+
+.juego img {
+  width: 200px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.puntuacion {
+  font-size: 1.4rem;
+  color: #ffaa00;
+}
+
+.contacto {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 30px;
+}
+
+.contacto h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.form-grupo {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-grupo label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.form-grupo input,
+.form-grupo textarea {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 8px;
+  transition: border 0.3s;
+}
+
+.form-grupo input:focus,
+.form-grupo textarea:focus {
+  border-color: #0066ff;
+  outline: none;
+}
+
+#boton {
+  align-self: center;
+  width: 50%;
+  margin-top: 10px;
+}
+
+#boton:hover {
+  background-color: #004bcc;
+}
